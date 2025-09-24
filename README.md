@@ -23,8 +23,7 @@ AN AI Career Booster is a modern web application that provides users with tailor
 
 -   **Frontend**: React (Vite) + Tailwind CSS
 -   **Backend**: Python + Flask
--   **AI Model**: Google Gemini 1.5 Flash
--   **Cloud Services**: Google Cloud Secret Manager for API key storage
+-   **AI Model**: Google's AI
 
 
 ---
