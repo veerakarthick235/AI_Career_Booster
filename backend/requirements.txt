@@ -1,0 +1,6 @@
+Flask
+Flask-Cors
+gunicorn
+google-cloud-secret-manager
+firebase-admin
+google-generativeai
